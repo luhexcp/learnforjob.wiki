@@ -203,9 +203,9 @@
    《大型分布式网站架构设计与实践》up to p185
 
    ```
-   - java成神之路系列 学习至 【内存可见性】[1.5h] 
+   - java成神之路系列 学习至 【多线程内存】[1.5h] 
    ```
-   http://www.imooc.com/learn/352【内存可见性】
+   http://www.imooc.com/learn/352【多线程内存】
   
    ```
   - keep健身[0.4h] 
