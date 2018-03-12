@@ -317,7 +317,7 @@
   - keep健身[0.4h]
 
 - 2018-03-13   
-  - python 学习至【运用对象】[1h]
+  - python 学习至【对象】[1h]
    ```
    https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000【函数高级特性】
 
