@@ -322,7 +322,7 @@
    https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000【函数高级特性】
 
    ```
-   - java成神之路系列 学习至 【内存模型】[1.5h] 
+   - java成神之路系列 学习至 【内存管理】[1.5h] 
    ```
    http://www.imooc.com/learn/352【多线程内存】
   
